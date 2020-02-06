@@ -11,4 +11,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 
 # Softbank Robotics
 ## Pepper
-
+* [How to check the pepper version](http://doc.aldebaran.com/2-5/family/pepper_technical/pepper_versions.html)
+* [NAOqi documentation center](http://doc.aldebaran.com)
+* [Pepper SDK for Android](https://qisdk.softbankrobotics.com/sdk/doc/pepper-sdk/index.html)
