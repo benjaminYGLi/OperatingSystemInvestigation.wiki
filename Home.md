@@ -9,3 +9,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 # OpenSource Hardware
 * [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)
 
+# Softbank Robotics
+## Pepper
+
