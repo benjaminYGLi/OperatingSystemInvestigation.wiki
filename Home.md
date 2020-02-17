@@ -30,6 +30,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [Win10 + CMake + MinGW](https://blog.csdn.net/zhaotun123/article/details/100042073)
 * [How to use SDL2 on Windows](https://www.cnblogs.com/cheungxiongwei/p/7774527.html)
 * [C语言+SDL2 图形化编程](https://www.cnblogs.com/flipped/p/5552899.html)
+* [SDL 2.0 如何在 windows 上使用？](https://www.cnblogs.com/cheungxiongwei/p/7774527.html)
 
 ## Windows Related Issues
 * [Windows Visual Studio 2015 create Win32 project](https://blog.csdn.net/lucky51222/article/details/48653663)
