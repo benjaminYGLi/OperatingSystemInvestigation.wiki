@@ -28,6 +28,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [Windows 下 SDL 开发环境搭建](https://blog.csdn.net/yanghangjun/article/details/5985329)
 * [Windows 下 SDL 显示图像和文字](https://blog.csdn.net/skywalker_leo/article/details/42776377)
 * [Win10 + CMake + MinGW](https://blog.csdn.net/zhaotun123/article/details/100042073)
+* [How to use SDL2 on Windows](https://www.cnblogs.com/cheungxiongwei/p/7774527.html)
 
 ## Windows Related Issues
 * [Windows Visual Studio 2015 create Win32 project](https://blog.csdn.net/lucky51222/article/details/48653663)
