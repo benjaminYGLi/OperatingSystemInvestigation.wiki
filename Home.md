@@ -16,7 +16,16 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [Pepper SDK for Android](https://qisdk.softbankrobotics.com/sdk/doc/pepper-sdk/index.html)
 
 # SDL Related
+## SDL2.0
 * [SDL2.0 Introduction](http://wiki.libsdl.org/Introduction)
 * [SDL2.0 API by Category](http://wiki.libsdl.org/APIByCategory)
-* [Windows 下 SDL 开发环境搭建](https://blog.csdn.net/yanghangjun/article/details/5985329)
+* [SDL2.0 Related projects](https://www.libsdl.org/projects/)
 * [SDL2.0 downloads](https://www.libsdl.org/download-2.0.php)
+
+## Windows
+* [Windows 下 SDL 开发环境搭建](https://blog.csdn.net/yanghangjun/article/details/5985329)
+* [Windows 下 SDL 显示图像和文字](https://blog.csdn.net/skywalker_leo/article/details/42776377)
+
+## Windows Related Issues
+* [Windows Visual Studio 2015 create Win32 project](https://blog.csdn.net/lucky51222/article/details/48653663)
+* [Visual Studio 2015 ucrtbased.dll 丢失](https://blog.csdn.net/so_geili/article/details/53009680)
