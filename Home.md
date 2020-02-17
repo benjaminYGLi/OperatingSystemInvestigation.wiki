@@ -33,3 +33,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Windows Related Issues
 * [Windows Visual Studio 2015 create Win32 project](https://blog.csdn.net/lucky51222/article/details/48653663)
 * [Visual Studio 2015 ucrtbased.dll 丢失](https://blog.csdn.net/so_geili/article/details/53009680)
+
+# CProgramming
+* [C APIs](https://www.runoob.com/cprogramming/c-function-strcat.html)
