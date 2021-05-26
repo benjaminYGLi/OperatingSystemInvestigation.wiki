@@ -41,3 +41,10 @@ Welcome to the OperatingSystemInvestigation wiki!
 
 # Media_Server
 * [Media Server](https://github.com/ireader/media-server)
+
+# Standards
+* [EN50155]
+* [TS16949]
+* [DO-160]
+* [AEC-Q100]
+* [ISO 26262]
