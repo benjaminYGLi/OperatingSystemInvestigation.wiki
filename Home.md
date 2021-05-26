@@ -45,6 +45,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 # Standards
 * [EN50155]
 * [TS16949]
-* [DO-160]
+* [DO-160](https://en.wikipedia.org/wiki/DO-160)
 * [AEC-Q100](http://www.aecouncil.com/AECDocuments.html)
 * [ISO 26262](https://en.wikipedia.org/wiki/ISO_26262)
