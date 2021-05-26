@@ -43,7 +43,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [Media Server](https://github.com/ireader/media-server)
 
 # Standards
-* [EN50155]
+* [EN50155](https://en.wikipedia.org/wiki/EN_50155)
 * [TS16949]
 * [DO-160](https://en.wikipedia.org/wiki/DO-160)
 * [AEC-Q100](http://www.aecouncil.com/AECDocuments.html)
