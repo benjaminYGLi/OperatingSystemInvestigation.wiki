@@ -48,3 +48,8 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [DO-160](https://en.wikipedia.org/wiki/DO-160)
 * [AEC-Q100](http://www.aecouncil.com/AECDocuments.html)
 * [ISO 26262](https://en.wikipedia.org/wiki/ISO_26262)
+## Bus and Protocals
+* [控制器局域网 CAN](https://en.wikipedia.org/wiki/CAN_bus)
+* [局域互联网络 LIN](https://zh.wikipedia.org/wiki/LIN)
+* [面向媒体的系统传输 MOST](https://en.wikipedia.org/wiki/MOST_Bus)
+* [汽车级以太网和TCP/IP网络 BroadR-Reach](https://en.wikipedia.org/wiki/BroadR-Reach)
