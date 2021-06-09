@@ -53,3 +53,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [局域互联网络 LIN](https://zh.wikipedia.org/wiki/LIN)
 * [面向媒体的系统传输 MOST](https://en.wikipedia.org/wiki/MOST_Bus)
 * [汽车级以太网和TCP/IP网络 BroadR-Reach](https://en.wikipedia.org/wiki/BroadR-Reach)
+## Diagnostic
+* [统一诊断服务 Unified Diagnostic Services](https://en.wikipedia.org/wiki/Unified_Diagnostic_Services)
+* [车载自动诊断系统 On-Board Diagnostics](https://en.wikipedia.org/wiki/On-board_diagnostics)
