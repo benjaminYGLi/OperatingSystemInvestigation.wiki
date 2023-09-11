@@ -61,3 +61,4 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## SystemC
 * [Trivial Examples For Basic SystemC understanding](https://github.com/TILhub/SystemC-Introduction)
 * [VP-Vibes: Virtual Prototype/Virtual Platform Builder for Embedded Systems](https://github.com/VP-Vibes)
+* [kosim](https://github.com/cicerone/kosim)
