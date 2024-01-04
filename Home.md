@@ -70,3 +70,4 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Virtual Platform
 * [open virtual platform](https://www.ovpworld.org/)
 * [R-Car VP](https://www.renesas.com/us/en/products/automotive-products/automotive-system-chips-socs/r-car-virtual-platform#overview)
+* [ASTC VLab](https://vlabworks.com/vdm-overview/)
