@@ -62,3 +62,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [Trivial Examples For Basic SystemC understanding](https://github.com/TILhub/SystemC-Introduction)
 * [VP-Vibes: Virtual Prototype/Virtual Platform Builder for Embedded Systems](https://github.com/VP-Vibes)
 * [kosim](https://github.com/cicerone/kosim)
+
+## GPGPU
+* [“青花瓷”开源平台网站：https://gpgpuarch.org/](https://github.com/SJTU-ACA-Lab/blue-porcelain)
+* [“承影”——基于RISC-V向量扩展的GPGPU](https://github.com/THU-DSP-LAB/ventus-gpgpu)
