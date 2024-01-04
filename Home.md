@@ -66,3 +66,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## GPGPU
 * [“青花瓷”开源平台网站：https://gpgpuarch.org/](https://github.com/SJTU-ACA-Lab/blue-porcelain)
 * [“承影”——基于RISC-V向量扩展的GPGPU](https://github.com/THU-DSP-LAB/ventus-gpgpu)
+
+## Virtual Platform
+* [open virtual platform](https://www.ovpworld.org/)
