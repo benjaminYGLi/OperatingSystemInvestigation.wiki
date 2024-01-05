@@ -71,3 +71,5 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [open virtual platform](https://www.ovpworld.org/)
 * [R-Car VP](https://www.renesas.com/us/en/products/automotive-products/automotive-system-chips-socs/r-car-virtual-platform#overview)
 * [ASTC VLab](https://vlabworks.com/vdm-overview/)
+* [caslab-NCKU/CASLab-GPU-SIM](https://github.com/caslab-NCKU/CASLab-GPU-SIM)
+* [GPGPU架構設計](https://caslab.ee.ncku.edu.tw/dokuwiki/group:gpu)
