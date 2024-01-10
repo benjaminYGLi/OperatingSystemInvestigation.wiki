@@ -74,5 +74,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [caslab-NCKU/CASLab-GPU-SIM](https://github.com/caslab-NCKU/CASLab-GPU-SIM)
 * [GPGPU架構設計](https://caslab.ee.ncku.edu.tw/dokuwiki/group:gpu)
 * [PicoGPU](https://github.com/DziubanMaciej/PicoGpu)
+* [Yet Another Parallel SystemC](https://github.com/tiagofalcao/yapsc)
 ## Virtual Machine
 * [gem5-graphics](https://github.com/gem5-graphics)
