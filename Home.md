@@ -81,8 +81,10 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Virtual Machine
 * [gem5-graphics](https://github.com/gem5-graphics)
 
-## NN compiler
+## NN/deep learning compiler
 * [glow](https://github.com/pytorch/glow)
+* [tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn)
+* [tvm](https://github.com/apache/tvm)
 
 ## Machine Learning Models
 * [ST Model zoo](https://github.com/STMicroelectronics/stm32ai-modelzoo/tree/main)
