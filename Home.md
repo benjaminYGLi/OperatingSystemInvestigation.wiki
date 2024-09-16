@@ -8,6 +8,9 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Ubuntu
 * [Ubuntu images download mirrors](http://mirrors.aliyun.com/ubuntu-releases/)
 
+# Android
+* [STM32MPU_EmbSW_Android_Overall_Offer](https://github.com/STMicroelectronics/STM32MPU_EmbSW_Android_Overall_Offer)
+
 # OpenSource Hardware
 * [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)
 
@@ -80,3 +83,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 
 ## NN compiler
 * [glow](https://github.com/pytorch/glow)
+
+## Machine Learning Models
+* [ST Model zoo](https://github.com/STMicroelectronics/stm32ai-modelzoo/tree/main)
