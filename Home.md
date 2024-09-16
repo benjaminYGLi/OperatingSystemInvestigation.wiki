@@ -81,7 +81,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Virtual Machine
 * [gem5-graphics](https://github.com/gem5-graphics)
 
-## NN/deep learning compiler
+# NN/deep learning compiler
 * [glow](https://github.com/pytorch/glow)
 * [tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn)
 * [tvm](https://github.com/apache/tvm)
@@ -89,7 +89,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Machine Learning Models
 * [ST Model zoo](https://github.com/STMicroelectronics/stm32ai-modelzoo/tree/main)
 
-### Models
+## Models
 * [TensorFlow](https://zh.wikipedia.org/wiki/TensorFlow)
 * [OpenNN](https://zh.wikipedia.org/wiki/OpenNN)
 * [PyTorch](https://zh.wikipedia.org/wiki/PyTorch)
