@@ -94,3 +94,8 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [OpenNN](https://zh.wikipedia.org/wiki/OpenNN)
 * [PyTorch](https://zh.wikipedia.org/wiki/PyTorch)
 * [Keras](https://zh.wikipedia.org/wiki/Keras)
+* [](https://github.com/foss-xtensa/nnlib-hifi5)
+
+## NN libs
+* [xtensa nnlib hifi5](https://github.com/foss-xtensa/nnlib-hifi5)
+* [tflite-micro](https://github.com/tensorflow/tflite-micro)
