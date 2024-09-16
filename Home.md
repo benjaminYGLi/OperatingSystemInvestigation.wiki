@@ -88,3 +88,9 @@ Welcome to the OperatingSystemInvestigation wiki!
 
 ## Machine Learning Models
 * [ST Model zoo](https://github.com/STMicroelectronics/stm32ai-modelzoo/tree/main)
+
+### Models
+* [TensorFlow](https://zh.wikipedia.org/wiki/TensorFlow)
+* [OpenNN](https://zh.wikipedia.org/wiki/OpenNN)
+* [PyTorch](https://zh.wikipedia.org/wiki/PyTorch)
+* [Keras](https://zh.wikipedia.org/wiki/Keras)
