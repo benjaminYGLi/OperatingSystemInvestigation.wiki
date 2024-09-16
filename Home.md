@@ -77,3 +77,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [Yet Another Parallel SystemC](https://github.com/tiagofalcao/yapsc)
 ## Virtual Machine
 * [gem5-graphics](https://github.com/gem5-graphics)
+
+## NN compiler
+* [glow](https://github.com/pytorch/glow)
