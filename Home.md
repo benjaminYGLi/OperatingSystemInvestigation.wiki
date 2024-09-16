@@ -97,6 +97,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [tflite-micro](https://github.com/tensorflow/tflite-micro)
 
 ## NN libs
+* [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN)
 * [xtensa nnlib hifi5](https://github.com/foss-xtensa/nnlib-hifi5)
 ### Use NN libs
 * [HiFi5 语音算法部署](https://r128.docs.aw-ol.com/dsp/dsp_deploy/)
