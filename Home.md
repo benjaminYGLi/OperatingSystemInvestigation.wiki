@@ -86,10 +86,10 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn)
 * [tvm](https://github.com/apache/tvm)
 
-## Machine Learning Models
-* [ST Model zoo](https://github.com/STMicroelectronics/stm32ai-modelzoo/tree/main)
+# Machine Learning
 
 ## Models
+* [ST Model zoo](https://github.com/STMicroelectronics/stm32ai-modelzoo/tree/main)
 * [TensorFlow](https://zh.wikipedia.org/wiki/TensorFlow)
 * [OpenNN](https://zh.wikipedia.org/wiki/OpenNN)
 * [PyTorch](https://zh.wikipedia.org/wiki/PyTorch)
