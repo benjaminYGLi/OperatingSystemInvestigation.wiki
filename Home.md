@@ -98,3 +98,5 @@ Welcome to the OperatingSystemInvestigation wiki!
 
 ## NN libs
 * [xtensa nnlib hifi5](https://github.com/foss-xtensa/nnlib-hifi5)
+### Use NN libs
+* [HiFi5 语音算法部署](https://r128.docs.aw-ol.com/dsp/dsp_deploy/)
