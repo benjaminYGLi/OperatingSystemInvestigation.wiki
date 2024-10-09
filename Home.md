@@ -108,3 +108,9 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 
 ### Use NN libs
 * [HiFi5 语音算法部署](https://r128.docs.aw-ol.com/dsp/dsp_deploy/)
+
+# Architectures
+
+* [ARC](https://www.synopsys.com/designware-ip/processor-solutions/arc-processors.html)
+* [xtensa](https://www.cadence.com/en_US/home/tools/silicon-solutions/compute-ip/tensilica-xtensa-controllers-and-extensible-processors.html)
+* [NIOS II](https://people.ece.cornell.edu/land/courses/ece5760/DE2/tut_nios2_introduction.pdf)
