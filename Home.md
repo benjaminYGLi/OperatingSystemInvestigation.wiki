@@ -35,10 +35,6 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [C语言+SDL2 图形化编程](https://www.cnblogs.com/flipped/p/5552899.html)
 * [SDL 2.0 如何在 windows 上使用？](https://www.cnblogs.com/cheungxiongwei/p/7774527.html)
 
-## Windows Related Issues
-* [Windows Visual Studio 2015 create Win32 project](https://blog.csdn.net/lucky51222/article/details/48653663)
-* [Visual Studio 2015 ucrtbased.dll 丢失](https://blog.csdn.net/so_geili/article/details/53009680)
-
 # CProgramming
 * [C APIs](https://www.runoob.com/cprogramming/c-function-strcat.html)
 
@@ -114,3 +110,7 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 * [ARC](https://www.synopsys.com/designware-ip/processor-solutions/arc-processors.html)
 * [xtensa](https://www.cadence.com/en_US/home/tools/silicon-solutions/compute-ip/tensilica-xtensa-controllers-and-extensible-processors.html)
 * [NIOS II](https://people.ece.cornell.edu/land/courses/ece5760/DE2/tut_nios2_introduction.pdf)
+
+# Binary translation
+
+* [BinaryTranslation](https://github.com/UtopianFuture/UtopianFuture.github.io/tree/master/BinaryTranslation)
