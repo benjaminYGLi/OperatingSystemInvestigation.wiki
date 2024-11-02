@@ -74,6 +74,7 @@ Welcome to the OperatingSystemInvestigation wiki!
 * [GPGPU架構設計](https://caslab.ee.ncku.edu.tw/dokuwiki/group:gpu)
 * [PicoGPU](https://github.com/DziubanMaciej/PicoGpu)
 * [Yet Another Parallel SystemC](https://github.com/tiagofalcao/yapsc)
+* [Minres HIFIVE1-VP](https://github.com/Minres/HIFIVE1-VP)
 ## Virtual Machine
 * [gem5-graphics](https://github.com/gem5-graphics)
 
