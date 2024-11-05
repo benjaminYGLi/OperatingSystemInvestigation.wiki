@@ -118,3 +118,4 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 # Binary translation
 
 * [BinaryTranslation](https://github.com/UtopianFuture/UtopianFuture.github.io/tree/master/BinaryTranslation)
+* [mcsema](https://github.com/lifting-bits/mcsema/tree/master)
