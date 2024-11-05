@@ -78,6 +78,9 @@ Welcome to the OperatingSystemInvestigation wiki!
 ## Virtual Machine
 * [gem5-graphics](https://github.com/gem5-graphics)
 
+## Tools
+* [embecosm resources](https://www.embecosm.com/resources/)
+
 # Compiler
 * [LLVM](https://llvm.org/)
 * [CS6120](https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/)
