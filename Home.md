@@ -120,3 +120,4 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 * [BinaryTranslation](https://github.com/UtopianFuture/UtopianFuture.github.io/tree/master/BinaryTranslation)
 * [mcsema](https://github.com/lifting-bits/mcsema/tree/master)
 * [retdec](https://github.com/avast/retdec)
+* [elfconv](https://github.com/yomaytk/elfconv)
