@@ -121,3 +121,7 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 * [mcsema](https://github.com/lifting-bits/mcsema/tree/master)
 * [retdec](https://github.com/avast/retdec)
 * [elfconv](https://github.com/yomaytk/elfconv)
+
+# Hypervisor
+* [Freescale Hypervisor](https://github.com/nxp-qoriq-yocto-sdk/hypervisor)
+* [Siemens Jailhouse](https://github.com/siemens/jailhouse)
