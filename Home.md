@@ -122,6 +122,11 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 * [retdec](https://github.com/avast/retdec)
 * [elfconv](https://github.com/yomaytk/elfconv)
 
+## SPIR-V
+* [SPIRV-LLVM-Translator](https://github.com/KhronosGroup/SPIRV-LLVM-Translator)
+* [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
+* [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools)
+
 # Hypervisor
 * [Freescale Hypervisor](https://github.com/nxp-qoriq-yocto-sdk/hypervisor)
 * [Siemens Jailhouse](https://github.com/siemens/jailhouse)
