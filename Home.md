@@ -127,6 +127,9 @@ https://github.com/benjaminYGLi/OperatingSystemInvestigation/wiki/build_with_vul
 * [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
 * [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools)
 * [SPIRV-Guide](https://github.com/KhronosGroup/SPIRV-Guide)
+* [SPIRV-VM](https://github.com/dfranx/SPIRV-VM)
+* [SPVM](https://robot9.me/spirv-virtual-machine-spvm)
+* [ShaderSim](https://justcode.be/shader_sim/)
 
 # Hypervisor
 * [Freescale Hypervisor](https://github.com/nxp-qoriq-yocto-sdk/hypervisor)
